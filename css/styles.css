@@ -119,9 +119,12 @@ main {
 }
 
 .preco {
-  font-size: 22px;
   font-weight: bold;
   color: var(--cor-destaque);
+}
+
+.produto-detalhe .preco {
+  font-size: 22px;
   margin: 0 0 16px;
 }
 
