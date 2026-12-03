@@ -42,7 +42,7 @@ nav {
   padding: 12px 16px;
 }
 
-.nav–icones {
+.nav-icones {
     display: flex;
     gap: 16px;
 }
@@ -98,7 +98,7 @@ main {
 }
 
 .relacionado {
-  margin-top: 4px;
+  margin-top: 40px;
 }
 
 .produto {
