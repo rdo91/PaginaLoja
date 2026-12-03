@@ -108,7 +108,8 @@ main {
 }
 
 .produto h3,
-.produto p {
+.produto p,
+.relacionado-item p {
   margin: 8px 0;
 }
 
