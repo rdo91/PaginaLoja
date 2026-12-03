@@ -113,6 +113,23 @@ main {
   margin: 8px 0;
 }
 
+.produto-detalhe h1 {
+  font-size: 26px;
+  margin: 16px 0 4px;
+}
+
+.preco {
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--cor-destaque);
+  margin: 0 0 16px;
+}
+
+.descricao {
+  line-height: 1.6;
+  color: #555;
+  margin: 0 0 24px;
+}
 
 button,
 .botao {
