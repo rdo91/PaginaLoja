@@ -58,13 +58,26 @@ nav {
 }
 
 .icone-voltar {
-  width: 30px;
+  width: 24px;
+  position: sticky;
+  top: 80px;
+  display: block;
+  margin: 8px 0 24px 8px;
+  border-radius: 50%;
+  background: var(--cor-destaque);
+  padding: 8px;
 }
 
 .icone-setacima {
   width: 24px;
+  position: sticky;
+  bottom: 16px;
   display: block;
-  margin: 24px auto;
+  margin: 16px 0 0 auto;
+  border-radius: 50%;
+  background: var(--cor-destaque);
+  padding: 8px;
+  
 }
 
 .hero {
@@ -117,8 +130,7 @@ main {
   border-radius: var(--raio);
 }
 
-.produto,
-.relacionado-item {
+.produto {
   background: var(--cor-fundo);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
 }
@@ -207,8 +219,3 @@ footer {
   width: 25px;
 }
 
-.relacionado-item {
-  padding: 8px;
-  box-shadow: var(--sombra-topo);
-  border-radius: var(--raio);
-}
