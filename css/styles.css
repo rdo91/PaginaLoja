@@ -175,6 +175,55 @@ main {
   border: none;
 }
 
+.titulo-pagina {
+  font-size: 26px;
+  margin: 0 0 16px;
+}
+
+fieldset label {
+  display: block;
+  margin: 12px 0 4px;
+}
+
+fieldset input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  font-weight: normal;
+  font-size: 14px;
+  color: var(--cor-texto-suave);
+}
+
+td {
+  padding: 10px 0;
+  border-top: 1px solid #eee;
+}
+
+th:nth-child(2), td:nth-child(2) {
+  text-align: center;
+}
+
+th:last-child, td:last-child {
+  text-align: right;
+}
+
+td:last-child {
+  font-weight: bold;
+  color: var(--cor-destaque);
+}
+
 button,
 .botao {
   border-radius: var(--raio);
