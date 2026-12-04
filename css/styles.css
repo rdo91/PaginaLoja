@@ -148,6 +148,10 @@ main {
   border-radius: var(--raio);
 }
 
+.produto-detalhe .botao {
+  width: 100%;
+}
+
 .preco {
   font-weight: bold;
   color: var(--cor-destaque);
