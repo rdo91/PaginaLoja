@@ -98,8 +98,7 @@ main {
 
 }
 
-.produtos img,
-.produto img {
+.produtos img {
   border-radius: var(--raio);
 }
 
@@ -107,10 +106,21 @@ main {
   margin-top: 40px;
 }
 
+.relacionado-item img {
+  border-radius: var(--raio);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
 .produto {
   padding: 16px;
   box-shadow: var(--sombra-topo);
   border-radius: var(--raio);
+}
+
+.produto,
+.relacionado-item {
+  background: var(--cor-fundo);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
 }
 
 .produto h3,
@@ -123,6 +133,9 @@ main {
 .produto-detalhe h1 {
   font-size: 26px;
   margin: 16px 0 4px;
+}
+.produto-detalhe img {
+  border-radius: var(--raio);
 }
 
 .preco {
