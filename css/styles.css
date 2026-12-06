@@ -205,13 +205,20 @@ fieldset label {
   margin: 12px 0 4px;
 }
 
-fieldset input[type="text"] {
+fieldset input[type="text"], input[type="number"] {
   width: 100%;
   box-sizing: border-box;
   padding: 10px;
   border: 1px solid #ccc;
   border-radius: 8px;
   font-size: 16px;
+}
+
+input[type="number"] {
+  width: 70px;
+  padding: 8px;
+  margin-bottom: 20px;
+  text-align: center;
 }
 
 table {
@@ -227,12 +234,16 @@ th {
   padding-bottom: 8px;
 }
 
-legend {
-  float: left;
-  width:100%;
+legend, caption {
   font-weight: bold;
   font-size: 18px;
   margin-bottom: 12px;
+  text-align: left;
+}
+
+legend {
+  float: left;
+  width:100%;
 }
 
 td {
