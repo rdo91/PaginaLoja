@@ -233,6 +233,9 @@ td {
   clear: both;
 }
 
+.termos {
+  margin-bottom: 16px;
+}
 th:nth-child(2), td:nth-child(2) {
   text-align: center;
 }
