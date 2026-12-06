@@ -293,7 +293,7 @@ button,
   text-decoration: none;
   font-size: 16px;
   font-family: inherit;
-  transition: background-color 0.2s;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
 
 form .botao {
@@ -342,6 +342,10 @@ footer {
 
 .redes img {
   width: 25px;
+}
+
+a:hover {
+  opacity: 0.7;
 }
 
 a:focus-visible, button:focus-visible {
