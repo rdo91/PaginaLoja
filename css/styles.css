@@ -7,9 +7,12 @@
   --cor-texto: #2a1e17;
   --cor-texto-suave: #555;
   --espaco: 16px;
+  --espaco-p: 8px;
+  --espaco-g: 24px
   --raio: 12px;
   --fonte-titulos: "Lato", Arial, sans-serif;
   --fonte-texto: Arial, Helvetica, sans-serif;
+  
 
 }
 
@@ -43,12 +46,12 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 12px 16px;
+  padding: 12px var(--espaco);
 }
 
 .nav-icones {
     display: flex;
-    gap: 16px;
+    gap: var(--espaco);
 }
 
 .logo {
@@ -57,25 +60,25 @@ nav {
 
 .icone-menu,
 .icone-carrinho {
-  width: 24px;
+  width: var(--espaco-g);
 }
 
 .icone-voltar {
-  width: 24px;
+  width: var(--espaco-g);
   display: block;
-  margin: 8px 0 24px 0;
+  margin: var(--espaco-p) 0 var(--espaco-g) 0;
   border-radius: 50%;
   background: var(--cor-destaque);
-  padding: 8px;
+  padding: var(--espaco-p);
 }
 
 .icone-setacima {
-  width: 24px;
+  width: var(--espaco-g);
   display: block;
-  margin: 16px auto 0 auto;
+  margin: var(--espaco) auto 0 auto;
   border-radius: 50%;
   background: var(--cor-destaque);
-  padding: 8px;
+  padding: var(--espaco-p);
   
 }
 
@@ -96,23 +99,23 @@ h1, h2, h3 {
 
 .hero h1 {
   font-size: 36px;
-  margin: 24px 0 8px;
+  margin: var(--espaco-g) 0 var(--espaco-p);
 }
 
 .hero h2 {
   font-weight: normal;
   font-size: 18px;
-  margin: 0 0 24px;
+  margin: 0 0 var(--espaco-g);
   color: var(--cor-texto-suave);
 }
 
 main {
-  padding: 20px 16px;
+  padding: 20px var(--espaco);
 }
 
 .produtos, .relacionado {
   display: grid;
-  gap: 16px;
+  gap: var(--espaco);
   text-align: center;
   scroll-margin-top: 80px;
 
@@ -132,7 +135,7 @@ main {
 }
 
 .produto, .checkout, fieldset, .resumo {
-  padding: 16px;
+  padding: var(--espaco);
   border-radius: var(--raio);
   background: var(--cor-fundo);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
@@ -142,12 +145,12 @@ main {
 .produto p,
 .relacionado-item h3,
 .relacionado-item p {
-  margin: 8px 0;
+  margin: var(--espaco-p) 0;
 }
 
 .produto-detalhe h1 {
   font-size: 26px;
-  margin: 16px 0 4px;
+  margin: var(--espaco) 0 4px;
 }
 .produto-detalhe img {
   border-radius: var(--raio);
@@ -164,29 +167,29 @@ main {
 
 .produto-detalhe .preco {
   font-size: 22px;
-  margin: 0 0 16px;
+  margin: 0 0 var(--espaco);
 }
 
 .descricao {
   line-height: 1.6;
   color: var(--cor-texto-suave);
-  margin: 0 0 24px;
+  margin: 0 0 var(--espaco-g);
 }
 
 .checkout, fieldset, .resumo {
-  margin: 0 0 16px;
+  margin: 0 0 var(--espaco);
   border: none;
 }
 
 .titulo-pagina {
   font-size: 26px;
-  margin: 0 0 16px;
+  margin: 0 0 var(--espaco);
 }
 
 .resumo p {
   display:flex;
   justify-content: space-between;
-  margin: 0 0 8px;
+  margin: 0 0 var(--espaco-p);
   color: var(--cor-texto-suave);
 }
 
@@ -213,13 +216,13 @@ fieldset input[type="text"], input[type="number"] {
   box-sizing: border-box;
   padding: 10px;
   border: 1px solid #ccc;
-  border-radius: 8px;
+  border-radius: var(--espaco-p);
   font-size: 16px;
 }
 
 input[type="number"] {
   width: 70px;
-  padding: 8px;
+  padding: var(--espaco-p);
   margin-bottom: 20px;
   text-align: center;
 }
@@ -234,7 +237,7 @@ th {
   font-weight: normal;
   font-size: 14px;
   color: var(--cor-texto-suave);
-  padding-bottom: 8px;
+  padding-bottom: var(--espaco-p);
 }
 
 legend, caption {
@@ -263,12 +266,12 @@ td {
 .opcaopagamento, .termos {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: var(--espaco-p);
   clear: both;
 }
 
 .termos {
-  margin-bottom: 16px;
+  margin-bottom: var(--espaco);
 }
 th:nth-child(2), td:nth-child(2) {
   text-align: center;
@@ -285,7 +288,7 @@ td:last-child {
 
 button,
 .botao {
-  border-radius: var(--raio);
+  border-radius: 8px;
   cursor: pointer;
   text-decoration: none;
   font-size: 16px;
@@ -310,7 +313,7 @@ button:hover {
 
 .botao {
   display: inline-block;
-  padding: 16px 32px;
+  padding: var(--espaco) 32px;
   font-size: 18px;
   background: var(--cor-destaque);
   color: var(--cor-fundo);
@@ -326,7 +329,7 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 16px;
+  padding: var(--espaco);
   background: var(--cor-fundo);
   box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
 }
