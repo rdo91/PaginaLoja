@@ -180,6 +180,12 @@ main {
   margin: 0 0 16px;
 }
 
+.resumo p {
+  display:flex;
+  justify-content: space-between;
+  margin: 0 0 8px;
+}
+
 fieldset label {
   display: block;
   margin: 12px 0 4px;
