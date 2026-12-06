@@ -184,6 +184,19 @@ main {
   display:flex;
   justify-content: space-between;
   margin: 0 0 8px;
+  color: var(--cor-texto-suave);
+}
+
+.resumo .total {
+  font-weight: bold;
+  font-size: 20px;
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+  margin-top: 12px;
+}
+
+.resumo .total span:last-child {
+  color: var(--cor-destaque)
 }
 
 fieldset label {
