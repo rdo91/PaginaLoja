@@ -3,28 +3,31 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/styles.css" />
     <title>Carrinho</title>
   </head>
   <body id="topo">
-<header>
+    <header>
       <nav>
         <a href="index.html"
           ><img class="logo" src="images/logo.png" alt="logo"
         /></a>
         <div class="nav-icones">
-        <a href=""
-          ><img class="icone-menu" src="images/menu.svg" alt="menu"
-        /></a>
-        <a href="carrinho.html"
-          ><img
-            class="icone-carrinho"
-            src="images/shoppingcart.svg"
-            alt="carrinho"
-        /></a>
+          <a href=""
+            ><img class="icone-menu" src="images/menu.svg" alt="menu"
+          /></a>
+          <a href="carrinho.html"
+            ><img
+              class="icone-carrinho"
+              src="images/shoppingcart.svg"
+              alt="carrinho"
+          /></a>
         </div>
       </nav>
     </header>
@@ -32,7 +35,7 @@
     <main>
       <h1 class="titulo-pagina">Carrinho</h1>
       <section class="checkout">
-        <table>          
+        <table>
           <thead>
             <tr>
               <th>Nome</th>
@@ -86,19 +89,23 @@
         <fieldset>
           <legend>Pagamento</legend>
 
-          <label for="multibanco">Multibanco</label>
-          <input
-            type="radio"
-            id="multibanco"
-            name="pagamento"
-            value="multibanco"
-          />
+          <label class="opcaopagamento">
+            <input type="radio" name="pagamento" value="multibanco" />
+            <img src="images/multibanco.svg" alt="multibanco" />
+            Multibanco
+          </label>
 
-          <label for="mbway">MB Way</label>
-          <input type="radio" id="mbway" name="pagamento" value="mbway" />
+          <label class="opcaopagamento">
+            <input type="radio" name="pagamento" value="mbway" />
+            <img src="images/mbway.svg" alt="mbway" />
+            MBWay
+          </label>
 
-          <label for="visa">Visa</label>
-          <input type="radio" id="visa" name="pagamento" value="visa" />
+          <label class="opcaopagamento">
+            <input type="radio" name="pagamento" value="Visa" />
+            <img src="images/visa.svg" alt="visa" />
+            Visa
+          </label>
         </fieldset>
 
         <label for="termos">Aceito os Termos e Condições</label>
@@ -109,11 +116,11 @@
     </main>
     <footer>
       <img class="logo" src="images/logo.png" alt="logo" />
-   
+
       <div class="redes">
-           <a href="mailto:ruioliveira24@gmail.com"
-        ><img src="images/email.svg" alt="Email"
-      /></a>
+        <a href="mailto:ruioliveira24@gmail.com"
+          ><img src="images/email.svg" alt="Email"
+        /></a>
         <a href="https://www.facebook.com" target="_blank" rel="noopener"
           ><img src="images/facebook.svg" alt="Facebook"
         /></a>
