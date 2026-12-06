@@ -204,6 +204,15 @@ th {
   font-weight: normal;
   font-size: 14px;
   color: var(--cor-texto-suave);
+  padding-bottom: 8px;
+}
+
+legend {
+  float: left;
+  width:100%;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 4px;
 }
 
 td {
