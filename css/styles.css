@@ -8,7 +8,7 @@
   --cor-texto-suave: #555;
   --espaco: 16px;
   --espaco-p: 8px;
-  --espaco-g: 24px
+  --espaco-g: 24px;
   --raio: 12px;
   --fonte-titulos: "Lato", Arial, sans-serif;
   --fonte-texto: Arial, Helvetica, sans-serif;
@@ -60,11 +60,11 @@ nav {
 
 .icone-menu,
 .icone-carrinho {
-  width: var(--espaco-g);
+  width: 24px;
 }
 
 .icone-voltar {
-  width: var(--espaco-g);
+  width: 24px;
   display: block;
   margin: var(--espaco-p) 0 var(--espaco-g) 0;
   border-radius: 50%;
@@ -73,7 +73,7 @@ nav {
 }
 
 .icone-setacima {
-  width: var(--espaco-g);
+  width: 24px;
   display: block;
   margin: var(--espaco) auto 0 auto;
   border-radius: 50%;
@@ -216,7 +216,7 @@ fieldset input[type="text"], input[type="number"] {
   box-sizing: border-box;
   padding: 10px;
   border: 1px solid #ccc;
-  border-radius: var(--espaco-p);
+  border-radius: 8px;
   font-size: 16px;
 }
 
