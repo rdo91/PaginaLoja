@@ -75,13 +75,13 @@
           <legend>Formulário de Entrega</legend>
 
           <label for="nome">Nome</label>
-          <input type="text" id="nome" name="nome" />
+          <input type="text" id="nome" name="nome" required/>
 
           <label for="apelido">Apelido</label>
-          <input type="text" id="apelido" name="apelido" />
+          <input type="text" id="apelido" name="apelido" required/>
 
           <label for="morada">Morada</label>
-          <input type="text" id="morada" name="morada" />
+          <input type="text" id="morada" name="morada" required/>
 
           <label for="postal">Código Postal</label>
           <input
@@ -90,6 +90,8 @@
             name="postal"
             placeholder="1234-567"
             maxlength="8"
+            required
+            pattern="[0-9]{4}-[0-9]{3}"
           />
         </fieldset>
 
@@ -97,7 +99,7 @@
           <legend>Pagamento</legend>
 
           <label class="opcaopagamento">
-            <input type="radio" name="pagamento" value="applepay" />
+            <input type="radio" name="pagamento" value="applepay" required/>
             <img src="images/Apple_Pay_logo.svg" alt="Apple Pay" />
           </label>
 
