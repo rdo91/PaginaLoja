@@ -188,15 +188,16 @@ main {
 }
 
 .resumo .total {
+  color: var(--cor-texto);
   font-weight: bold;
   font-size: 20px;
   border-top: 1px solid #eee;
   padding-top: 12px;
-  margin-top: 12px;
+  margin: 12px 0 0;
 }
 
 .resumo .total span:last-child {
-  color: var(--cor-destaque)
+  color: var(--cor-destaque);
 }
 
 fieldset label {
