@@ -8,6 +8,9 @@
   --cor-texto-suave: #555;
   --espaco: 16px;
   --raio: 12px;
+  --fonte-titulos: "Lato", Arial, sans-serif;
+  --fonte-texto: Arial, Helvetica, sans-serif;
+
 }
 
 html {
@@ -19,7 +22,7 @@ body {
   color: var(--cor-texto);
   margin: 0;
   padding: 0;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--fonte-texto);
 }
 
 img {
@@ -88,7 +91,7 @@ nav {
 }
 
 h1, h2, h3 {
-  font-family: "Lato", Arial, sans-serif;
+  font-family: var(--fonte-titulos);
 }
 
 .hero h1 {
