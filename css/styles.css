@@ -228,6 +228,7 @@ td {
   display: flex;
   align-items: center;
   gap: 8px;
+  clear: both;
 }
 
 th:nth-child(2), td:nth-child(2) {
