@@ -221,7 +221,9 @@ td {
 }
 
 .opcaopagamento img {
-  height: 24px;
+  height: 32px;
+  weight: 48px;
+  object-fit: cover;
 }
 
 .opcaopagamento {
