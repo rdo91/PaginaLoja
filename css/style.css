@@ -96,7 +96,6 @@ nav {
   margin: 0 auto;
   width: 100%;
   box-sizing: border-box;
-  padding: 0 var(--espaco);
 }
 
 .hero h1 {
@@ -386,6 +385,9 @@ a:focus-visible, button:focus-visible {
 }
 
 @media (min-width: 768px) {
+  .hero {
+    padding: 0 var(--espaco);
+  }
   .hero img {
     height: 550px;
   }
