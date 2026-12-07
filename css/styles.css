@@ -384,5 +384,21 @@ a:focus-visible, button:focus-visible {
     gap: var(--espaco-g);
     align-items: center;
   }
+  .carrinho {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    column-gap: var(--espaco-g);
+    align-items: start;
+    grid-template-areas:
+      "titulo  titulo"
+      "form    artigos"
+      "form    resumo"
+      "form    .";
+  }
 }
+
+.titulo-pagina { grid-area: titulo; }
+.checkout      { grid-area: artigos; }
+.resumo        { grid-area: resumo; }
+.carrinho form { grid-area: form; }
 
