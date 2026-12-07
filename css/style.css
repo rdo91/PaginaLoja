@@ -384,6 +384,12 @@ a:focus-visible, button:focus-visible {
   outline-offset: 3px;
 }
 
+a:focus-visible .icone-setacima,
+a:focus-visible .icone-voltar {
+  outline: 3px solid var(--cor-destaque);
+  outline-offset: 3px;
+}
+
 @media (min-width: 768px) {
   .hero {
     padding: 0 var(--espaco);
