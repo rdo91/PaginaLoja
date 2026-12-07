@@ -60,7 +60,7 @@ Já conhecia a convenção BEM (bloco `cartao`, elementos como `cartao__titulo` 
  
 ## Reflexão
  
-Esta foi a primeira página que fiz "a sério", e não podia estar mais satisfeito com o resultado.
+Esta foi a primeira página que fiz "a sério", e estou contente com o resultado.
  
 A maior dificuldade foi o início: uma página em branco assusta-me. O planeamento, com a ajuda de amigos designers e da IA, ajudou-me a criar na cabeça uma imagem do que queria fazer. A partir daí, foi escrever.
  
