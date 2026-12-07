@@ -404,6 +404,9 @@ a:focus-visible, button:focus-visible {
       "form    resumo"
       "form    .";
   }
+  .icone-setacima--produto {
+    display:none;
+  }
 }
 
 .titulo-pagina { grid-area: titulo; }
