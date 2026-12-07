@@ -140,7 +140,6 @@ main {
 
 .relacionado {
   margin-top: 40px;
-  grid-template-columns: repeat(3,1fr);
 }
 
 .relacionado h2 {
@@ -381,5 +380,11 @@ a:focus-visible, button:focus-visible {
     grid-template-columns: 1fr 1fr;
     gap: var(--espaco-g);
     align-items: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .relacionado {
+      grid-template-columns: repeat(3,1fr);
   }
 }
