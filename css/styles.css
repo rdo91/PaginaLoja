@@ -52,7 +52,8 @@ nav {
   padding: 12px var(--espaco);
   margin: 0 auto;
   max-width: 1100px;
-  
+  box-sizing: border-box;
+
 }
 
 .nav-icones {
@@ -351,7 +352,7 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: var(--espaco) max(var(--espaco), calc((100% - 1100px) / 2));
+  padding: var(--espaco) max(var(--espaco), calc((100% - 1100px) / 2 + var(--espaco)));
   background: var(--cor-fundo);
   box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
   
