@@ -372,6 +372,9 @@ a:focus-visible, button:focus-visible {
   .hero img {
     height: 550px;
   }
+  .relacionado {
+      grid-template-columns: repeat(3,1fr);
+  }
 }
 
 @media (min-width: 1024px) {
@@ -383,8 +386,3 @@ a:focus-visible, button:focus-visible {
   }
 }
 
-@media (min-width: 768px) {
-  .relacionado {
-      grid-template-columns: repeat(3,1fr);
-  }
-}
